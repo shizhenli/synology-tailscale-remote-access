@@ -13,25 +13,29 @@ categories:
 category_slug: "remote-access"
 ---
 
-You are remotely connected to your Synology NAS through Tailscale, but the Synology firewall silently drops the connection, leaving you unable to reach shares or DSM.
+You are remotely connected to your Synology NAS through Tailscale, but the connection fails or is silently dropped before you can reach shares or DSM. Treat the Tailscale policy and the Synology firewall as two separate filters, and identify the actual source of the remote request before changing either.
 
-## Check the Firewall Rule Order
+## Identify the real source and destination
 
-Open Control Panel > Security > Firewall. Select the profile that applies to your Tailscale interface (usually the default profile). Look at the rule list from top to bottom. Firewall rules are evaluated in order, and the first matching rule wins. If a deny rule for the Tailscale subnet (100.64.0.0/10) appears above your allow rule, traffic is dropped before the allow is ever reached. Move the allow rule above any deny rule that covers the same source range, then click Apply.
+On the **remote client**, run `tailscale status` and note its own Tailscale address (`100.x.y.z`). That client address is the source that the NAS firewall sees. The NAS's Tailscale address is the **destination**, not the source. Do not put the NAS address in the source field of the firewall rule.
 
-## Confirm the Interface and Source
+Check the tailnet policy in the Tailscale admin console: the remote client must be allowed to reach the NAS on the service port (for example 5000/5001 for DSM). If the policy does not permit that client-to-NAS path, fix the policy before touching the Synology firewall.
 
-In Tailscale admin, note the NAS's Tailscale IP (100.x.y.z). In the firewall rule, verify the source is either that exact IP or the 100.64.0.0/10 range, and the destination is the NAS. A common mistake is allowing only the LAN subnet (192.168.x.0/24) while remote clients arrive from the Tailscale range. If the rule does not match the actual source, the default deny action applies.
+## Check the NAS firewall rule
 
-## Verification Test
+Open Control Panel > Security > Firewall and select the profile applied to the Tailscale interface. Verify that an allow rule matches the **remote client's Tailscale address** (or the appropriate tailnet range) and the DSM/service port, and that the rule order places it before a broader deny. Do not disable the entire firewall as a diagnostic shortcut; that removes protection and does not prove which rule or source is wrong. Use the firewall log or a temporary, narrowly scoped test rule instead.
 
-From the remote device, run `tailscale ping <nas-tailscale-ip>` to confirm the tunnel is healthy, then attempt to open DSM at `http://<nas-tailscale-ip>:5000`. If DSM loads, the firewall now permits the traffic. If it still times out, temporarily disable the firewall for 30 seconds and retry. A successful connection with the firewall off confirms the rule order or source is still wrong.
+## Verification test
+
+From the remote client, run `tailscale ping <nas-tailscale-ip>` to confirm the tunnel, then test the actual service port rather than only ICMP. On Windows, `Test-NetConnection <nas-tailscale-ip> -Port 5000`; on macOS/Linux, `nc -vz <nas-tailscale-ip> 5000`. If the TCP port opens and DSM loads, the path is working. If it fails, record the client's Tailscale IP, NAS IP, port, tailnet policy rule, and firewall rule/log entry; do not change multiple layers at once.
 
 ## Rollback Note
 
-If you changed rule order and lost LAN access, re-enable the previous rule set by restoring your saved firewall configuration from Control Panel > Security > Firewall > Restore. Keep a backup before editing.
+If you changed rule order and lost LAN access, restore the saved firewall configuration from Control Panel > Security > Firewall > Restore. Keep a backup before editing. Remove any temporary test rule after the check.
 
-If a **synology tailscale acl blocked** condition persists after these checks,
+If a **synology tailscale acl blocked** condition persists after these checks, include the remote client's Tailscale IP, NAS IP, tested port, policy rule, and firewall log in your request.
+
+Official references: [Tailscale Synology integration](https://tailscale.com/docs/integrations/synology) and [Tailscale access control](https://tailscale.com/docs/features/access-control).
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
 
