@@ -1,7 +1,7 @@
 ---
 title: "Synology Tailscale ACL Blocked: When the Firewall Drops Remote Connections"
 description: "Troubleshoot Synology Tailscale ACL blocked: firewall drops remote connection. Step-by-step checks to restore access without breaking security."
-seo_title: "Fix Synology Tailscale ACL Blocked: Firewall Drops Remote Connection"
+seo_title: "Synology Tailscale ACL Blocked: When the Firewall Drops Remote Connections"
 seo_description: "Troubleshoot Synology Tailscale ACL blocked: firewall drops remote connection. Step-by-step checks to restore access without breaking security."
 keywords:
   - "synology tailscale acl blocked"

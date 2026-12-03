@@ -1,7 +1,7 @@
 ---
 title: "Synology Firewall Drops Tailscale Traffic: A Step-by-Step Diagnosis"
 description: "Tailscale is up but the Synology firewall drops remote connections? Follow these checks to diagnose and restore access, with a safe rollback."
-seo_title: "Synology Firewall Tailscale: Fix Dropped Remote Connections"
+seo_title: "Synology Firewall Drops Tailscale Traffic: A Step-by-Step Diagnosis"
 seo_description: "Tailscale is up but the Synology firewall drops remote connections? Follow these checks to diagnose and restore access, with a safe rollback."
 keywords:
   - "synology firewall tailscale"

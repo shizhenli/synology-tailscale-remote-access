@@ -1,7 +1,7 @@
 ---
 title: "Synology Firewall Blocking Tailscale: Diagnose and Restore Remote Access"
 description: "Tailscale shows connected but Synology firewall drops remote access? Follow these checks to diagnose and restore the expected firewall behavior."
-seo_title: "Synology Firewall Tailscale: Fix Blocked Remote Connection"
+seo_title: "Synology Firewall Blocking Tailscale: Diagnose and Restore Remote Access"
 seo_description: "Tailscale shows connected but Synology firewall drops remote access? Follow these checks to diagnose and restore the expected firewall behavior."
 keywords:
   - "synology firewall tailscale"

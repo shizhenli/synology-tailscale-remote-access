@@ -1,7 +1,7 @@
 ---
 title: "Subnet Router Does Not Expose the LAN: Fixing the Synology Tailscale Route"
 description: "Remote client can't reach LAN devices through your Synology Tailscale subnet router? Follow these checks to verify advertised routes, client approval, and forwarding."
-seo_title: "Tailscale Subnet Router Synology: LAN Not Exposed Fix"
+seo_title: "Subnet Router Does Not Expose the LAN: Fixing the Synology Tailscale Route"
 seo_description: "Remote client can't reach LAN devices through your Synology Tailscale subnet router? Follow these checks to verify advertised routes, client approval, and forwarding."
 keywords:
   - "tailscale subnet router synology"

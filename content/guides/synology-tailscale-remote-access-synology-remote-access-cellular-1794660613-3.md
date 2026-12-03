@@ -1,7 +1,7 @@
 ---
 title: "Synology Remote Access Cellular: Tailscale Shows Connected but SMB/DSM Unreachable"
 description: "Tailscale shows connected but your Synology NAS share or DSM is unreachable over cellular? Follow these practical checks to diagnose and restore access."
-seo_title: "Synology Remote Access Cellular: Fix Tailscale Connected but NAS Share Unreachable"
+seo_title: "Synology Remote Access Cellular: Tailscale Shows Connected but SMB/DSM Unreachable"
 seo_description: "Tailscale shows connected but your Synology NAS share or DSM is unreachable over cellular? Follow these practical checks to diagnose and restore access."
 keywords:
   - "synology remote access cellular"

@@ -1,7 +1,7 @@
 ---
 title: "Tailscale Synology Connection Timeout After an Update: Restore Remote Access"
 description: "After a Synology update, Tailscale shows connected but remote requests time out. Follow these checks to restore access and roll back if needed."
-seo_title: "Fix Tailscale Synology Connection Timeout After Update"
+seo_title: "Tailscale Synology Connection Timeout After an Update: Restore Remote Access"
 seo_description: "After a Synology update, Tailscale shows connected but remote requests time out. Follow these checks to restore access and roll back if needed."
 keywords:
   - "tailscale synology connection timeout"

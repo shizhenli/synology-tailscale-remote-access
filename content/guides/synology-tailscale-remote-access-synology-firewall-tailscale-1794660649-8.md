@@ -1,7 +1,7 @@
 ---
 title: "Synology Firewall Tailscale: Restore Remote Access When the Firewall Drops Tailscale Traffic"
 description: "Tailscale shows connected but the Synology firewall drops remote access. Diagnose synology firewall tailscale rules and restore connectivity with a controlled test."
-seo_title: "Synology Firewall Tailscale: Fix Dropped Remote Connections"
+seo_title: "Synology Firewall Tailscale: Restore Remote Access When the Firewall Drops Tailscale Traffic"
 seo_description: "Tailscale shows connected but the Synology firewall drops remote access. Diagnose synology firewall tailscale rules and restore connectivity with a controlled test."
 keywords:
   - "synology firewall tailscale"

@@ -1,7 +1,7 @@
 ---
 title: "Synology Firewall Blocking Tailscale: How to Confirm and Fix the Drop"
 description: "Tailscale shows connected but the Synology firewall drops your remote connection. Follow these checks to confirm the block and restore access safely."
-seo_title: "Synology Firewall Tailscale: Fix Blocked Remote Connection"
+seo_title: "Synology Firewall Blocking Tailscale: How to Confirm and Fix the Drop"
 seo_description: "Tailscale shows connected but the Synology firewall drops your remote connection. Follow these checks to confirm the block and restore access safely."
 keywords:
   - "synology firewall tailscale"

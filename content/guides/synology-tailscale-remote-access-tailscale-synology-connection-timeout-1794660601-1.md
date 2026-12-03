@@ -1,7 +1,7 @@
 ---
 title: "Tailscale Synology Connection Timeout After an Update: Diagnose and Recover"
 description: "Resolve a Tailscale Synology connection timeout that appears after an update, with step-by-step checks, a verification test, and rollback guidance."
-seo_title: "Fix Tailscale Synology Connection Timeout After Update"
+seo_title: "Tailscale Synology Connection Timeout After an Update: Diagnose and Recover"
 seo_description: "Resolve a Tailscale Synology connection timeout that appears after an update, with step-by-step checks, a verification test, and rollback guidance."
 keywords:
   - "tailscale synology connection timeout"

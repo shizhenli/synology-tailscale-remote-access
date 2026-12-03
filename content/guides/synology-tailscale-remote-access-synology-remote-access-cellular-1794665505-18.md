@@ -1,7 +1,7 @@
 ---
 title: "Tailscale Shows Connected but Synology NAS Share Is Unreachable on Cellular"
 description: "Fix Tailscale connected but Synology NAS share unreachable on cellular. Step-by-step checks for SMB/DSM access, firewall, and verification."
-seo_title: "Synology Remote Access Cellular: Fix Tailscale Connected but NAS Share Unreachable"
+seo_title: "Tailscale Shows Connected but Synology NAS Share Is Unreachable on Cellular"
 seo_description: "Fix Tailscale connected but Synology NAS share unreachable on cellular. Step-by-step checks for SMB/DSM access, firewall, and verification."
 keywords:
   - "synology remote access cellular"

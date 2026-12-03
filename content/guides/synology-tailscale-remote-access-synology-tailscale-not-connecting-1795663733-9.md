@@ -1,7 +1,7 @@
 ---
 title: "Synology Tailscale Not Connecting: When SMB or DSM Is Unreachable After Tailscale Connects"
 description: "Tailscale shows connected but your Synology NAS share or DSM is unreachable? Follow these focused checks to diagnose and restore access."
-seo_title: "Synology Tailscale Not Connecting: Fix SMB/DSM Unreachable"
+seo_title: "Synology Tailscale Not Connecting: When SMB or DSM Is Unreachable After Tailscale Connects"
 seo_description: "Tailscale shows connected but your Synology NAS share or DSM is unreachable? Follow these focused checks to diagnose and restore access."
 keywords:
   - "synology tailscale not connecting"

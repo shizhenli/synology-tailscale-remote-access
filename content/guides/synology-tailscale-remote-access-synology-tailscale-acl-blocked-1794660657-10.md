@@ -1,7 +1,7 @@
 ---
 title: "Synology Tailscale ACL Blocked: When the Firewall Drops Remote Traffic"
 description: "Tailscale shows connected but the Synology firewall drops your remote session. Walk through targeted checks to confirm the block, verify a fix, and roll back safely."
-seo_title: "Synology Tailscale ACL Blocked: Firewall Drops Remote Connection Fix"
+seo_title: "Synology Tailscale ACL Blocked: When the Firewall Drops Remote Traffic"
 seo_description: "Tailscale shows connected but the Synology firewall drops your remote session. Walk through targeted checks to confirm the block, verify a fix, and roll back safely."
 keywords:
   - "synology tailscale acl blocked"

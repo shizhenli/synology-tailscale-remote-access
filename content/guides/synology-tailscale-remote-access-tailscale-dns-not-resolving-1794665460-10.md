@@ -1,7 +1,7 @@
 ---
 title: "Tailscale DNS Not Resolving: Fix the MagicDNS Name for Your Synology NAS (Step-by-Step)"
 description: "Troubleshoot why your Synology NAS Tailscale name fails to resolve on a remote client. Step-by-step checks, exact result interpretation, and a verification test."
-seo_title: "Tailscale DNS Not Resolving: Fix MagicDNS Name for Synology NAS"
+seo_title: "Tailscale DNS Not Resolving: Fix the MagicDNS Name for Your Synology NAS (Step-by-Step)"
 seo_description: "Troubleshoot why your Synology NAS Tailscale name fails to resolve on a remote client. Step-by-step checks, exact result interpretation, and a verification test."
 keywords:
   - "tailscale dns not resolving"

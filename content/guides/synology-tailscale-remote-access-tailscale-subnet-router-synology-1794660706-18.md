@@ -1,7 +1,7 @@
 ---
 title: "Tailscale Subnet Router on Synology: LAN Devices Unreachable After Setup"
 description: "Remote client can't reach LAN devices through your Synology subnet router? Follow these checks to diagnose and restore access."
-seo_title: "Fix Tailscale Subnet Router on Synology Not Exposing LAN"
+seo_title: "Tailscale Subnet Router on Synology: LAN Devices Unreachable After Setup"
 seo_description: "Remote client can't reach LAN devices through your Synology subnet router? Follow these checks to diagnose and restore access."
 keywords:
   - "tailscale subnet router synology"
