@@ -30,8 +30,6 @@ With mobile data on and exit node disabled, open a browser and load your NAS's T
 ## Rollback and recovery
 If changes break access, revert to the last working state: disable the exit node, use the NAS's Tailscale IP directly, and restart the Tailscale service on both devices. This restores basic connectivity while you investigate further.
 
-For persistent **synology tailscale mobile data** issues,
+For persistent **synology tailscale mobile data** issues, [ask for help](/#consult) and we'll guide you through a deeper diagnosis.
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult) and we'll guide you through a deeper diagnosis.

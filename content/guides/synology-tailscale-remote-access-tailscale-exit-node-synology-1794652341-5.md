@@ -31,8 +31,6 @@ Re-enable the exit node on the phone. Run a quick request to the NAS Tailscale I
 
 If changes make access worse, disable the exit node on the phone and revert any recent firewall rule on the Synology. Confirm basic NAS access over Tailscale before re-enabling the exit node.
 
-If the failure persists after these checks,
+If the failure persists after these checks, [ask for help](/#consult) with your Tailscale status output and firewall rules.
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult) with your Tailscale status output and firewall rules.

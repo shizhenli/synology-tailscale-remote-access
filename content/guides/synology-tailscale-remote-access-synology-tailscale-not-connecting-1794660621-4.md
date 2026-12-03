@@ -35,8 +35,6 @@ From the remote device, run `ping <NAS-Tailscale-IP>` and then open `\\<NAS-Tail
 
 If a firewall or SMB change makes things worse, re-enable the previous rule or binding immediately and retest local LAN access before continuing.
 
-If these checks do not restore the share,
+If these checks do not restore the share, [ask for help](/#consult).
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult).

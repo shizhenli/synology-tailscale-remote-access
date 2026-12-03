@@ -31,8 +31,6 @@ From your remote device, run `ping <NAS-Tailscale-IP>` then `curl -k https://<NA
 
 Before changing firewall rules, export your current configuration. If a change breaks local access, you can restore the previous profile via DSM's firewall settings or by temporarily disabling the firewall through SSH. Always keep a local admin session open when editing rules.
 
-If the **synology tailscale acl blocked** issue persists after these checks,
+If the **synology tailscale acl blocked** issue persists after these checks, [ask for help](/#consult) for a guided review.
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult) for a guided review.

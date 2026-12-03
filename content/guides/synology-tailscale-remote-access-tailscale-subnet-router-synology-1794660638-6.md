@@ -33,8 +33,6 @@ From the remote client, ping a LAN device IP (not the NAS). A reply confirms the
 
 ## Rollback note
 
-If changes break NAS access, remove the subnet route in the admin console and restart Tailscale on the Synology to restore the previous state. For guided diagnosis,
+If changes break NAS access, remove the subnet route in the admin console and restart Tailscale on the Synology to restore the previous state. For guided diagnosis, [ask for help](/#consult).
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult).

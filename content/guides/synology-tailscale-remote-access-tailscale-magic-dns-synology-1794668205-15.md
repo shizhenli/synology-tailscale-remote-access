@@ -29,8 +29,6 @@ On the remote client, run `nslookup nas-name.tailnet-name.ts.net` (or `dig`). A 
 
 ## Rollback and recovery
 
-If you changed DNS settings, revert them to the previous state before testing again. Restart the Tailscale service on both devices after any change. If the issue persists, re-authenticate the NAS in the Tailscale admin console. For a controlled diagnosis of your **tailscale magic dns synology** setup,
+If you changed DNS settings, revert them to the previous state before testing again. Restart the Tailscale service on both devices after any change. If the issue persists, re-authenticate the NAS in the Tailscale admin console. For a controlled diagnosis of your **tailscale magic dns synology** setup, [ask for help](/#consult).
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult).

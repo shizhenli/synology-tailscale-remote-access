@@ -35,8 +35,6 @@ From the remote device, attempt to mount the share using the Tailscale IP: `\\<t
 
 If changes break local access, disable the new firewall rule and restart the Tailscale package on the NAS. Revert to the previous working configuration before further testing.
 
-If these steps don't restore access,
+If these steps don't restore access, [ask for help](/#consult) for a guided diagnosis.
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult) for a guided diagnosis.

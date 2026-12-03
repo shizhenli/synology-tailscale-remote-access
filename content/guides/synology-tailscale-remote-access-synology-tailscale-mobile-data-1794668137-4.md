@@ -31,8 +31,6 @@ Disable Wi-Fi on your phone, keep Tailscale on, and open the NAS share or DSM in
 
 If changes break access, revert the exit node selection to None and re-enable the previous firewall rule. Document the working state before further edits.
 
-For hands-on help with your **synology tailscale mobile data** setup,
+For hands-on help with your **synology tailscale mobile data** setup, [ask for help](/#consult).
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult).

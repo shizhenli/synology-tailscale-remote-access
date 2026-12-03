@@ -31,8 +31,6 @@ From the remote device, run a ping to the NAS Tailscale IP and then open a DSM s
 
 Before editing rules, export the current firewall configuration. If remote access breaks completely, re-enable the previous profile or restore the export from local access. Do not leave the firewall disabled permanently.
 
-If the **synology firewall tailscale** rule still drops traffic after these checks,
+If the **synology firewall tailscale** rule still drops traffic after these checks, [ask for help](/#consult) with your firewall log excerpt.
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult) with your firewall log excerpt.

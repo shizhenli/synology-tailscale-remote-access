@@ -27,8 +27,6 @@ From the remote device, try reaching the NAS by its Tailscale IP rather than its
 ## Roll back if the update is the cause
 If checks pass but timeouts persist, reinstall the previous Tailscale package version from Synology's package archive, then reconnect. This reverses a bad **tailscale synology package update** without touching your shares.
 
-If the connection still times out after these steps,
+If the connection still times out after these steps, [ask for help](/#consult) with your package version and test results.
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult) with your package version and test results.

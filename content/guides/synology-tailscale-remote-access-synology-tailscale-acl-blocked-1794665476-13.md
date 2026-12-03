@@ -31,8 +31,6 @@ From your remote device, ping the NAS Tailscale IP (e.g., `ping 100.x.x.x`). If 
 
 If you added a broad allow rule and want to revert, simply disable or delete that rule in the firewall list. The previous deny policy will resume, so test access again afterward.
 
-If the firewall rules look correct but connections still fail, the issue may be a **synology tailscale acl blocked** entry in Tailscale's admin console. Review your ACL policy to ensure your user or device is permitted to reach the NAS. For guided assistance,
+If the firewall rules look correct but connections still fail, the issue may be a **synology tailscale acl blocked** entry in Tailscale's admin console. Review your ACL policy to ensure your user or device is permitted to reach the NAS. For guided assistance, [ask for help](/#consult).
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult).

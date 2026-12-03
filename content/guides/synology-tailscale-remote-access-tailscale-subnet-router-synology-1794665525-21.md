@@ -33,8 +33,6 @@ From the remote client, ping a LAN device by IP, then open its web interface. A 
 
 ## Rollback note
 
-If changes break access, revert the firewall rule and re-approve the original subnet route. For guided diagnosis of your **tailscale subnet router synology** setup,
+If changes break access, revert the firewall rule and re-approve the original subnet route. For guided diagnosis of your **tailscale subnet router synology** setup, [ask for help](/#consult).
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult).

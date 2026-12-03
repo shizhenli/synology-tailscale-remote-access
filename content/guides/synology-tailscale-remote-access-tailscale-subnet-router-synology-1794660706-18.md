@@ -35,8 +35,6 @@ From the remote client, attempt to access a LAN device's web interface or share.
 
 If changes cause loss of connectivity, revert to the previous subnet advertisement and re-approve routes. Restart Tailscale on both Synology and client.
 
-If the problem persists,
+If the problem persists, [ask for help](/#consult) for a guided diagnosis.
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult) for a guided diagnosis.

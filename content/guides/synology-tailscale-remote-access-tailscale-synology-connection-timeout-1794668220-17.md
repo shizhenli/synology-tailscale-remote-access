@@ -27,8 +27,6 @@ From the remote device, run `tailscale ping <nas-name>` and then try opening the
 ## Rollback note
 If the checks above pass and the timeout persists, reinstall the previous Tailscale package version from Package Center, then restart the package. Keep a note of the working version before updating again.
 
-If the **tailscale synology connection timeout** continues after these steps,
+If the **tailscale synology connection timeout** continues after these steps, [ask for help](/#consult) with your `tailscale status` output and route table.
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult) with your `tailscale status` output and route table.

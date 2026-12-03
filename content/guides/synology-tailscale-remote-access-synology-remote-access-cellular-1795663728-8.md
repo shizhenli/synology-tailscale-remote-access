@@ -23,8 +23,6 @@ Then verify Tailscale on the NAS is running and not just installed. In Package C
 
 Run a simple verification test: from the remote device, ping the NAS Tailscale IP. If ping fails, the tunnel or firewall is blocking. If ping succeeds but SMB fails, test port 445 with a port checker or try DSM on 5001. This tells you whether the block is network-wide or service-specific.
 
-If you changed firewall rules and lost access, disable the firewall temporarily via DSM or local console, then re-add a correct allow rule. For **synology remote access cellular** setups, keep the Tailscale rule above any deny rules. If these steps don't isolate it,
+If you changed firewall rules and lost access, disable the firewall temporarily via DSM or local console, then re-add a correct allow rule. For **synology remote access cellular** setups, keep the Tailscale rule above any deny rules. If these steps don't isolate it, [ask for help](/#consult).
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult).

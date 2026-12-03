@@ -33,8 +33,6 @@ With the corrected rule in place, reconnect from your remote device and open a s
 
 If the change makes things worse, disable the firewall again to regain access, then revert your last rule edit. Keep a known-good rule set exported before making changes.
 
-If the **synology firewall tailscale** rule still drops traffic after these checks,
+If the **synology firewall tailscale** rule still drops traffic after these checks, [ask for help](/#consult) with your rule order and interface list.
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult) with your rule order and interface list.

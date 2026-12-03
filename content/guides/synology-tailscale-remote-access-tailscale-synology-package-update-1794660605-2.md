@@ -30,8 +30,6 @@ From a remote device on Tailscale, ping the NAS's Tailscale IP, then open a shar
 ## Rollback note
 If timeouts persist, reinstall the previous Tailscale package version from Package Center's manual install option, then restart. Keep the current configuration backup before rolling back.
 
-If these steps do not restore access,
+If these steps do not restore access, [ask for help](/#consult).
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult).

@@ -33,10 +33,8 @@ After these steps, the magicdns name does not resolve should be resolved: the na
 
 ## Rollback and recovery
 
-If changes break connectivity, revert by disabling MagicDNS in the admin console and restarting Tailscale on the NAS and client. This restores previous IP-based access. For persistent issues,
+If changes break connectivity, revert by disabling MagicDNS in the admin console and restarting Tailscale on the NAS and client. This restores previous IP-based access. For persistent issues, [ask for help](/#consult).
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult).
 
 Remember: **tailscale magic dns synology** resolution depends on consistent naming and DNS acceptance on both ends.

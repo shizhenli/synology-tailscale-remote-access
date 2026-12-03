@@ -33,8 +33,6 @@ After adjustments, run `ping <tailscale-ip>` again, then attempt to mount the sh
 
 ## Rollback and recovery
 
-If changes break local access, re-enable the firewall and revert any interface binding changes. Keep a note of original settings. For persistent issues,
+If changes break local access, re-enable the firewall and revert any interface binding changes. Keep a note of original settings. For persistent issues, [ask for help](/#consult) from our team.
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult) from our team.

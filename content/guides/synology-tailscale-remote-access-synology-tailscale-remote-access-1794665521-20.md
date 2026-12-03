@@ -35,8 +35,6 @@ From the remote device, map the share using the Tailscale IP directly: `\\100.x.
 
 If a firewall or service change breaks local LAN access, restore the previous rule set and re-enable the original SMB settings before continuing.
 
-For a guided review of your **synology tailscale remote access** setup,
+For a guided review of your **synology tailscale remote access** setup, [ask for help](/#consult).
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult).

@@ -31,8 +31,6 @@ From the remote client, ping a LAN device and then open its web interface. If bo
 
 If changes make things worse, remove the advertised subnet on the Synology and re-approve it in the admin console. This returns you to the previous state without disrupting direct Tailscale access to the NAS.
 
-For a guided diagnosis of your **tailscale subnet router synology** setup,
+For a guided diagnosis of your **tailscale subnet router synology** setup, [ask for help](/#consult).
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult).

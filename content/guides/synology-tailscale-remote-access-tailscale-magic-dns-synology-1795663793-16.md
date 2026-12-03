@@ -29,8 +29,6 @@ From the remote client, run `nslookup your-nas-name` or `ping your-nas-name`. If
 
 ## Rollback and Recovery
 
-If changes break connectivity, revert DNS settings to their previous state and restart the Tailscale service on both devices. For persistent issues with **tailscale magic dns synology**,
+If changes break connectivity, revert DNS settings to their previous state and restart the Tailscale service on both devices. For persistent issues with **tailscale magic dns synology**, [ask for help](/#consult) to get a targeted review.
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult) to get a targeted review.

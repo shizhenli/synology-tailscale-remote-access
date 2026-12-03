@@ -35,8 +35,6 @@ Connect a laptop to the same Tailscale tailnet and open the NAS share. If it wor
 
 If a firewall or ACL change breaks access, revert the last rule and re-enable the previous state before retesting. Keep a note of the original rule order.
 
-For a guided diagnosis of your **synology remote access cellular** setup,
+For a guided diagnosis of your **synology remote access cellular** setup, [ask for help](/#consult).
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult).

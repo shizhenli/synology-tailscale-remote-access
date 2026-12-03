@@ -35,8 +35,6 @@ From the remote client, run `ping nas-name.tailnet-name.ts.net`. A successful re
 
 ## Rollback note
 
-If changes break connectivity, revert the DNS settings in the admin console and restart the Tailscale service on both devices. If the issue persists,
+If changes break connectivity, revert the DNS settings in the admin console and restart the Tailscale service on both devices. If the issue persists, [ask for help](/#consult).
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult).

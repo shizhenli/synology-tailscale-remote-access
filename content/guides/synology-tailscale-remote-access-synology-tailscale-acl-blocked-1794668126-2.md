@@ -30,8 +30,6 @@ From a remote device on Tailscale, run ping to the NAS's Tailscale IP, then open
 ## Rollback note
 Before editing rules, export the firewall profile. If remote access breaks entirely, re-import the saved profile to restore the previous state.
 
-If the logs still show drops after reordering,
+If the logs still show drops after reordering, [ask for help](/#consult) with your firewall export and a log snippet.
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult) with your firewall export and a log snippet.

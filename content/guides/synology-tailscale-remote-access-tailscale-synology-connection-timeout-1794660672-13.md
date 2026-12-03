@@ -31,8 +31,6 @@ From the remote device, ping the NAS Tailscale IP directly, then open one shared
 
 If the timeout began immediately after the update, reinstall the previous Tailscale package version from Synology's package archive, then restart the package. Keep a note of the working version before updating again.
 
-If these checks do not restore access,
+If these checks do not restore access, [ask for help](/#consult) with your `tailscale status` output and package version.
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult) with your `tailscale status` output and package version.

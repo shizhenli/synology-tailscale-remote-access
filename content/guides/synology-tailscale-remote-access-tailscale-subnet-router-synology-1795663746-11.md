@@ -33,8 +33,6 @@ From the remote client, ping a LAN device by IP (e.g., `ping 192.168.1.50`). If 
 
 ## Rollback note
 
-If changes break NAS access, re-enable the previous firewall rules and re-approve only the original subnet. For persistent issues,
+If changes break NAS access, re-enable the previous firewall rules and re-approve only the original subnet. For persistent issues, [ask for help](/#consult) before making further changes. Restoring the expected **tailscale subnet router synology** behavior means the route is advertised, approved, and accepted.
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult) before making further changes. Restoring the expected **tailscale subnet router synology** behavior means the route is advertised, approved, and accepted.

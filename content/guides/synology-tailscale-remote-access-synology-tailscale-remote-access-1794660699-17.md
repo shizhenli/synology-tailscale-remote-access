@@ -31,8 +31,6 @@ Reconnect to the share using the Tailscale IP directly (for example, `\\100.x.x.
 
 If you changed firewall rules or disabled services during diagnosis, revert them one at a time and retest after each change so you can identify which adjustment restored access.
 
-If these steps don't resolve it,
+If these steps don't resolve it, [ask for help](/#consult) with your ping and port-test results.
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult) with your ping and port-test results.

@@ -30,8 +30,6 @@ After adjustments, disconnect and reconnect Tailscale on the remote device, then
 ## Rollback Note
 If changes break local access, revert firewall rules or disable the new rule temporarily. Keep a backup of firewall settings before editing.
 
-If the share remains unreachable after these steps,
+If the share remains unreachable after these steps, [ask for help](/#consult) for a guided review.
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult) for a guided review.

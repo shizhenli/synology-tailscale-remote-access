@@ -29,8 +29,6 @@ From the remote client, run `nslookup your-nas-name.your-tailnet.ts.net`. A corr
 
 ## Rollback and recovery
 
-If changes make things worse, revert the client DNS settings to automatic, restart the Tailscale service on both devices, and confirm the NAS still appears in `tailscale status`. If the name still fails after these steps,
+If changes make things worse, revert the client DNS settings to automatic, restart the Tailscale service on both devices, and confirm the NAS still appears in `tailscale status`. If the name still fails after these steps, [ask for help](/#consult) with your `tailscale dns status` output and the exact name you queried.
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult) with your `tailscale dns status` output and the exact name you queried.

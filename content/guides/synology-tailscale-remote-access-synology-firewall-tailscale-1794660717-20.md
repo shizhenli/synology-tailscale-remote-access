@@ -29,8 +29,6 @@ From a remote device on your tailnet, ping the NAS Tailscale IP (100.x.x.x). The
 
 ## Rollback if needed
 
-If you lose local access after changing rules, connect to the NAS locally and disable the firewall temporarily (Control Panel > Security > Firewall > Disable). Then re-enable and adjust the rule order so the Tailscale allow rule sits above any deny rules. For guided help,
+If you lose local access after changing rules, connect to the NAS locally and disable the firewall temporarily (Control Panel > Security > Firewall > Disable). Then re-enable and adjust the rule order so the Tailscale allow rule sits above any deny rules. For guided help, [ask for help](/#consult).
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult).

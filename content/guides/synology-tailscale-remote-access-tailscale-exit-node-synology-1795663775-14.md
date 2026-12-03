@@ -29,8 +29,6 @@ Switch the phone back to Wi-Fi, confirm the NAS opens, then toggle mobile data a
 
 ## Rollback and recovery
 
-If changes made things worse, disable the exit node on the phone and restart Tailscale on the NAS. Re-enable settings one at a time, testing after each, so you can identify the exact trigger. If the failure persists after these checks,
+If changes made things worse, disable the exit node on the phone and restart Tailscale on the NAS. Re-enable settings one at a time, testing after each, so you can identify the exact trigger. If the failure persists after these checks, [ask for help](/#consult) with your Tailscale status output and the exact step where it breaks.
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult) with your Tailscale status output and the exact step where it breaks.

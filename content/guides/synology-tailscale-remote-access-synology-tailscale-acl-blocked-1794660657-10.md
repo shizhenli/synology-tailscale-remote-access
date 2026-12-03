@@ -33,8 +33,6 @@ From the remote device, disconnect and reconnect Tailscale, then load DSM at the
 
 If the new rule breaks local access, edit the profile and move the allow rule back below your existing LAN rules, or delete it and reapply. Keep a note of the original order before saving.
 
-If rule order and interface binding both look correct and traffic still drops,
+If rule order and interface binding both look correct and traffic still drops, [ask for help](/#consult) with your profile export.
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult) with your profile export.

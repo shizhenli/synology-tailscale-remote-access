@@ -33,8 +33,6 @@ From the remote device, run ping 100.x.y.z (or use Tailscale ping in the admin c
 
 If changes break local access, re-enable the previous firewall profile or restore the last working SMB configuration. Keep a note of the original settings before editing. If the NAS becomes unreachable entirely, use local network access to revert.
 
-If these steps don't resolve it,
+If these steps don't resolve it, [ask for help](/#consult).
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult).

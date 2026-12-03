@@ -29,8 +29,6 @@ Switch the phone to Wi-Fi, disable the exit node, and confirm the NAS is reachab
 
 ## Rollback and recovery
 
-If changes make things worse, disable the exit node and revert any DNS or APN edits. Restart Tailscale on both devices. For guided recovery,
+If changes make things worse, disable the exit node and revert any DNS or APN edits. Restart Tailscale on both devices. For guided recovery, [ask for help](/#consult).
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult).

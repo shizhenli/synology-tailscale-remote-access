@@ -29,8 +29,6 @@ From the remote device, run `curl -I http://<nas-tailscale-ip>:5000` and confirm
 
 ## Rollback and Recovery
 
-If the timeout persists, roll back the package: uninstall Tailscale from Package Center, reinstall the previous version if available, and reconnect the NAS to your tailnet. Keep a note of the working version before updating again. If rollback is not possible,
+If the timeout persists, roll back the package: uninstall Tailscale from Package Center, reinstall the previous version if available, and reconnect the NAS to your tailnet. Keep a note of the working version before updating again. If rollback is not possible, [ask for help](/#consult) before making further changes.
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult) before making further changes.

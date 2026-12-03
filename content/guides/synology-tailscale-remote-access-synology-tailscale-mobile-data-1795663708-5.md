@@ -29,8 +29,6 @@ Disable the exit node, switch the phone to mobile data, and open a NAS share. If
 
 If changes make things worse, revert the exit node selection and restart Tailscale on both devices. Your previous working state returns once the exit node is deselected.
 
-If the cellular path still fails after these checks,
+If the cellular path still fails after these checks, [ask for help](/#consult) with your Tailscale status output and NAS logs.
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult) with your Tailscale status output and NAS logs.

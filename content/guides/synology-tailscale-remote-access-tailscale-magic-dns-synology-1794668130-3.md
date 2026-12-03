@@ -45,8 +45,6 @@ After enabling MagicDNS and confirming client DNS, run the nslookup again. A suc
 
 ## Rollback and Recovery
 
-If changes cause connectivity issues, revert by disabling MagicDNS in the admin console and restarting Tailscale on the NAS (`sudo tailscale down && sudo tailscale up`). This restores previous behavior. For persistent problems,
+If changes cause connectivity issues, revert by disabling MagicDNS in the admin console and restarting Tailscale on the NAS (`sudo tailscale down && sudo tailscale up`). This restores previous behavior. For persistent problems, [ask for help](/#consult).
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult).

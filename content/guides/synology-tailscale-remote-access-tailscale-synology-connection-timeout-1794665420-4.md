@@ -31,8 +31,6 @@ From the remote device, run `tailscale ping <nas-tailscale-ip>` again, then open
 
 ## Rollback note
 
-If the timeout began immediately after the package update, downgrade Tailscale in Package Center to the previous version and restart the package. This often restores the prior interface configuration while you diagnose further. If the problem persists,
+If the timeout began immediately after the package update, downgrade Tailscale in Package Center to the previous version and restart the package. This often restores the prior interface configuration while you diagnose further. If the problem persists, [ask for help](/#consult) with your `tailscale status` and `netcheck` output so the **tailscale synology connection timeout** can be traced precisely.
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult) with your `tailscale status` and `netcheck` output so the **tailscale synology connection timeout** can be traced precisely.

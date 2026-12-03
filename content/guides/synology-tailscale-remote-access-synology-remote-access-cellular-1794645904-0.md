@@ -35,8 +35,6 @@ On the remote device, run: smbclient -L //[Tailscale-IP] -U yourusername (or use
 
 If changes break local access, disable the firewall rule or revert SMB settings in Control Panel. Keep a local admin session open before editing.
 
-For persistent cases, **synology remote access cellular** setups often need Tailscale ACL checks—verify your tailnet policy allows the remote device to reach the NAS on ports 445 and 5001. If stuck,
+For persistent cases, **synology remote access cellular** setups often need Tailscale ACL checks—verify your tailnet policy allows the remote device to reach the NAS on ports 445 and 5001. If stuck, [ask for help](/#consult).
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult).

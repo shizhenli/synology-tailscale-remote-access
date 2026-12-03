@@ -30,8 +30,6 @@ If you changed firewall rules or SMB settings, revert them before further testin
 ## Verification
 After adjustments, disconnect and reconnect Tailscale on your phone, then open the share again. Success means the share mounts and DSM loads over the Tailscale IP.
 
-If it still fails,
+If it still fails, [ask for help](/#consult) with your ping and port test results. For **synology remote access cellular** issues, this focused check usually isolates the block.
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult) with your ping and port test results. For **synology remote access cellular** issues, this focused check usually isolates the block.

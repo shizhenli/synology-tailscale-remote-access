@@ -31,8 +31,6 @@ From the remote client, run `nslookup nasname.tailnet-name.ts.net` and then `pin
 
 If changes make things worse, disable MagicDNS, save, then re-enable it. On the client, run `tailscale down` then `tailscale up` to reset DNS. If the NAS name still won't resolve, remove and re-add the NAS device in the admin console, then reauthenticate the Synology package.
 
-If these steps don't restore resolution,
+If these steps don't restore resolution, [ask for help](/#consult) with your `tailscale status` and `nslookup` output for a controlled diagnosis.
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult) with your `tailscale status` and `nslookup` output for a controlled diagnosis.

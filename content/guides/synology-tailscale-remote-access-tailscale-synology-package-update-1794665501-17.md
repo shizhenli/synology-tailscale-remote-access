@@ -27,8 +27,6 @@ From a remote device on the same tailnet, run `tailscale ping <nas-name>` and th
 ## Roll back if needed
 If restarting and firewall checks fail, reinstall the previous package version from Package Center's manual install, then reapply your settings. Keep a note of your tailnet name and advertised routes before rolling back.
 
-If these steps do not restore access,
+If these steps do not restore access, [ask for help](/#consult) with your `tailscale status` output and firewall rules.
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult) with your `tailscale status` output and firewall rules.

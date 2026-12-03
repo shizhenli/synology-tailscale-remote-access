@@ -31,8 +31,6 @@ From the remote device, ping the NAS Tailscale IP, then open one share or the DS
 
 If the checks point to the update itself, reinstall the previous Tailscale package version from Synology's package archive, then run `tailscale up` again and repeat the verification test. Keep the old installer until remote access is confirmed.
 
-If the timeout persists after rollback,
+If the timeout persists after rollback, [ask for help](/#consult) with your `tailscale status` and `netcheck` output so the **tailscale synology connection timeout** can be diagnosed against your exact setup.
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult) with your `tailscale status` and `netcheck` output so the **tailscale synology connection timeout** can be diagnosed against your exact setup.

@@ -6,6 +6,7 @@ seo_description: "Tailscale is connected but the Synology firewall drops your re
 keywords:
   - "synology tailscale acl blocked"
 date: 2026-11-28T22:23:42+08:00
+lastmod: 2026-11-29T21:23:59+08:00
 publishDate: 2026-11-28T22:23:42+08:00
 draft: false
 categories:

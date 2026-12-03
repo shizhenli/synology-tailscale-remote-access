@@ -33,8 +33,6 @@ Disable Wi-Fi, keep mobile data on, and open your Synology share via its Tailsca
 
 ## Rollback and Recovery
 
-If changes break access, revert the exit node selection and restart the Tailscale app. For persistent issues with **synology tailscale mobile data**, reset the Tailscale connection on the phone and reauthenticate. If the problem remains,
+If changes break access, revert the exit node selection and restart the Tailscale app. For persistent issues with **synology tailscale mobile data**, reset the Tailscale connection on the phone and reauthenticate. If the problem remains, [ask for help](/#consult) before altering NAS firewall rules.
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult) before altering NAS firewall rules.

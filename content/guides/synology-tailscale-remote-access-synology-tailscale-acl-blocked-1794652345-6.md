@@ -35,8 +35,6 @@ From your remote device, run `ping <NAS-Tailscale-IP>` and then `curl -k https:/
 
 If reordering rules causes loss of LAN access, revert to the previous firewall profile by clicking Restore default settings, then reapply only the necessary allow rules. Always export the firewall configuration before changes.
 
-If the **synology tailscale acl blocked** issue persists after these steps,
+If the **synology tailscale acl blocked** issue persists after these steps, [ask for help](/#consult) for a guided diagnosis.
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult) for a guided diagnosis.

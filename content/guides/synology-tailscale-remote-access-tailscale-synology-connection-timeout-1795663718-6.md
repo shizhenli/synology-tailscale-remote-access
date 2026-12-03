@@ -31,8 +31,6 @@ From another device on the same Tailscale network, try `ping <NAS-Tailscale-IP>`
 
 If the timeout persists, roll back the Tailscale package to the previous version via Package Center, or reinstall it while keeping settings. Note that a DSM update can also reset network settings; reapply any custom firewall rules for the Tailscale interface.
 
-If these steps do not resolve your **tailscale synology connection timeout**,
+If these steps do not resolve your **tailscale synology connection timeout**, [ask for help](/#consult) with your logs for a guided diagnosis.
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult) with your logs for a guided diagnosis.

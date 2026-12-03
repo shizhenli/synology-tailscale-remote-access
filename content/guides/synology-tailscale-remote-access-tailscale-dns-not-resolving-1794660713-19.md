@@ -31,8 +31,6 @@ From the client, run `nslookup <nas-name>` or `ping <nas-name>`. If it returns t
 
 If changes to DNS settings break connectivity, revert to the previous configuration in the admin console and restart the Tailscale service on the NAS (`sudo tailscale down && sudo tailscale up`). This restores the prior state without losing tailnet membership.
 
-If the name still does not resolve after these checks,
+If the name still does not resolve after these checks, [ask for help](/#consult) for a guided diagnosis.
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult) for a guided diagnosis.

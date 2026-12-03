@@ -35,8 +35,6 @@ From the remote device, connect to smb://100.x.x.x and open https://100.x.x.x:50
 
 If disabling the firewall did not help, re-enable it before continuing so you don't leave the NAS exposed. If the NAS becomes unreachable entirely, reconnect it to your LAN and review changes locally.
 
-For a guided diagnosis of your **synology remote access cellular** setup,
+For a guided diagnosis of your **synology remote access cellular** setup, [ask for help](/#consult).
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult).

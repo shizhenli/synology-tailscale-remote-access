@@ -35,8 +35,6 @@ From the remote client, ping a LAN device by IP, not hostname. A successful repl
 
 If changes break connectivity, remove the advertised route with `tailscale up --advertise-routes=` and restart the service to return to the previous state.
 
-If the route still won't expose the LAN,
+If the route still won't expose the LAN, [ask for help](/#consult) with your route output and client status.
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult) with your route output and client status.

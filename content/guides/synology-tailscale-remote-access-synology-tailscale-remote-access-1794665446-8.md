@@ -35,8 +35,6 @@ From the remote device, run: ping [Tailscale-IP] (should reply), then open DSM a
 
 If a firewall change breaks local access, revert to the previous rule set via DSM's firewall backup or by temporarily disabling the firewall. Always keep a local admin session open when editing firewall rules.
 
-For a controlled diagnosis of your **synology tailscale remote access** setup,
+For a controlled diagnosis of your **synology tailscale remote access** setup, [ask for help](/#consult).
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult).

@@ -30,8 +30,6 @@ After adjusting firewall rules, retry the port test. Then attempt to map the sha
 ## Rollback Note
 If changes break local access, revert the firewall rule you added. Keep a note of the original settings.
 
-For persistent issues with **synology tailscale remote access**,
+For persistent issues with **synology tailscale remote access**, [ask for help](/#consult).
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult).

@@ -31,8 +31,6 @@ After flushing, run `ping nas.tailnet-name.ts.net`. A successful ping confirms r
 
 If changes worsen connectivity, revert to using the Tailscale IP for access. Disable any manual DNS overrides you added, restart Tailscale on both NAS and client, and re-enable MagicDNS. This restores the previous working state.
 
-If the name still won't resolve after these steps,
+If the name still won't resolve after these steps, [ask for help](/#consult) with your `tailscale status` and `tailscale dns status` outputs for a controlled diagnosis.
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult) with your `tailscale status` and `tailscale dns status` outputs for a controlled diagnosis.

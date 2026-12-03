@@ -31,8 +31,6 @@ From the remote device, run `tailscale ping <nas-tailscale-ip>` to confirm the t
 
 If the new rule locks you out, reconnect locally and disable the firewall profile temporarily, then correct the rule order. Keep a local admin session open while editing firewall rules so you can revert immediately.
 
-If the rule looks correct but traffic still drops, the profile may be bound to the wrong interface. For a guided review,
+If the rule looks correct but traffic still drops, the profile may be bound to the wrong interface. For a guided review, [ask for help](/#consult).
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult).

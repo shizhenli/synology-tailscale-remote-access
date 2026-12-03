@@ -35,8 +35,6 @@ If changes cause further issues, revert DNS settings to automatic (DHCP) and res
 
 After adjustments, run `nslookup your-nas-name` again. A successful response with the NAS's Tailscale IP confirms resolution. Then try accessing a share via the name.
 
-If the problem persists,
+If the problem persists, [ask for help](/#consult) for guided diagnosis.
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult) for guided diagnosis.

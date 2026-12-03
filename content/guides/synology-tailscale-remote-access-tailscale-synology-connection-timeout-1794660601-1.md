@@ -29,8 +29,6 @@ From a remote device on the same tailnet, run a ping to the NAS Tailscale IP, th
 
 ## Rollback and recovery
 
-If the timeout began immediately after the update and the checks above do not restore access, roll back to the previous Tailscale package version from Package Center, then reapply the update only after confirming remote access works. If you need a guided diagnosis,
+If the timeout began immediately after the update and the checks above do not restore access, roll back to the previous Tailscale package version from Package Center, then reapply the update only after confirming remote access works. If you need a guided diagnosis, [ask for help](/#consult).
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult).

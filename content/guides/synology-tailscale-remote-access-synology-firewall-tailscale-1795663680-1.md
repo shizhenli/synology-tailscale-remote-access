@@ -29,8 +29,6 @@ Verification test: from the remote device, reconnect to the NAS Tailscale IP on 
 
 Rollback note: before editing, export or screenshot your firewall rules. If the new rule causes unexpected blocking, disable the firewall, restore the previous rules, and re-enable it.
 
-If the rule looks correct but traffic is still dropped,
+If the rule looks correct but traffic is still dropped, [ask for help](/#consult) with your firewall profile and rule order.
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult) with your firewall profile and rule order.

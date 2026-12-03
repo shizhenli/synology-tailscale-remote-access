@@ -29,8 +29,6 @@ Re-enable the exit node, then run a simple request to the NAS Tailscale IP from 
 
 ## Rollback and recovery
 
-If changes make things worse, disable the exit node on the phone, reconnect Tailscale, and confirm direct NAS access before retrying. For deeper diagnosis of your **tailscale exit node synology** setup,
+If changes make things worse, disable the exit node on the phone, reconnect Tailscale, and confirm direct NAS access before retrying. For deeper diagnosis of your **tailscale exit node synology** setup, [ask for help](/#consult).
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult).

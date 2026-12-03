@@ -35,8 +35,6 @@ With the corrected rule in place, reconnect via Tailscale. Then, from another Ta
 
 If changes worsen access, re-enable the previous firewall configuration or temporarily disable the firewall to regain local access, then review logs under Log Center for denied packets.
 
-If you're still stuck after these steps,
+If you're still stuck after these steps, [ask for help](/#consult) and we'll review your specific rule set.
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult) and we'll review your specific rule set.

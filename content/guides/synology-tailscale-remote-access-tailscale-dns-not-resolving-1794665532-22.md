@@ -35,8 +35,6 @@ On the NAS, open Tailscale and ensure the machine name is set correctly and Magi
 
 If changes break connectivity, disable MagicDNS, restart Tailscale on both devices, then re-enable. This often clears stale DNS state without losing access.
 
-If the **tailscale dns not resolving** issue persists after these steps,
+If the **tailscale dns not resolving** issue persists after these steps, [ask for help](/#consult) for a guided diagnosis.
 
 ![A phone on cellular data opening a Synology share through Tailscale](/images/service-detail-960.webp "Synology Tailscale cellular access test")
-
-[Ask for help](/#consult) for a guided diagnosis.
